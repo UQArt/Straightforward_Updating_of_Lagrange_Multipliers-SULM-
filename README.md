@@ -21,7 +21,7 @@ Run the cells in order. The polynomial degree and sample sizes can be adjusted i
 
 ## Citation
 
-If you use this software in your research, please cite the following paper:
+For more details, please see the following paper:
 
 Lu, Q., Sharma, H., Shields, M. D., & Novák, L. (2026).
 *Physics-informed polynomial chaos expansion with enhanced constrained optimization solver and D-optimal sampling.*
